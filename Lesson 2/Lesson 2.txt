@@ -1,0 +1,41 @@
+CREATE DATABASE DBLesson1;
+
+USE Dblesson1;
+
+CREATE TABLE Tbl_Employees
+(
+    Id int,
+    Name varchar(50),
+    Age int,
+    Salary int,
+    Designation varchar(30)
+);
+
+INSERT INTO `tbl_employees` (`Id`, `Name`, `Age`, `Salary`, `Designation`)
+VALUES (001, 'Ali', 23, 30000, 'IT Specialist');
+INSERT INTO `tbl_employees` (`Id`, `Name`, `Age`, `Salary`, `Designation`)
+VALUES (002, 'Shafi', 21, 45000, 'Accounts');
+INSERT INTO `tbl_employees` (`Id`, `Name`, `Age`, `Salary`, `Designation`)
+VALUES (003, 'Moiz', 22, 49000, 'Creativ Designer');
+INSERT INTO `tbl_employees` (`Id`, `Name`, `Age`, `Salary`, `Designation`)
+VALUES (004, 'Ayan', 15, 48000, 'Software Developer Interneeee');
+
+SELECT * FROM `tbl_employees`;
+
+DELETE from `tbl_employees`;
+
+DELETE from `tbl_employees` WHERE `Id` = 3;
+
+ALTER TABLE tbl_employees RENAME to tbl_Employee;
+
+DROP TABLE tbl_employee;
+
+DROP DATABASE dblesson0109g;
+
+TRUNCATE TABLE tbl_employees;
+
+SELECT Name, Age, Designation from tbl_employees;
+
+SELECT * FROM tbl_employees WHERE Salary >= 45000;
+
+UPDATE tbl_employees SET Salary = 50000 WHERE Id = 1;
