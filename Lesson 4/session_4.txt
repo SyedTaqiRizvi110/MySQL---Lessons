@@ -1,0 +1,41 @@
+CREATE TABLE Persons (
+    ID int NOT NULL,
+    LastName varchar(255) NOT NULL,
+    FirstName varchar(255),
+    Age int,
+    City varchar(255) DEFAULT 'Karachi'
+);
+___________________________________________________
+INSERT INTO Persons (ID,LastName,FirstName,Age)
+VALUES 
+(1, 'faizan','muhammad',24);
+__________________________________________________
+SELECT ID,FirstName FROM persons;
+__________________________________________________
+SELECT ID AS Emp_id,FirstName FROM persons4;
+___________________________________________________
+SELECT ID AS "Emp id",FirstName FROM persons4;
+____________________________________________________
+SELECT * FROM persons4
+WHERE Age = 24;
+_____________________________________________________
+SELECT * FROM persons4
+WHERE Age > 24;
+______________________________________________________
+SELECT * FROM persons4
+WHERE Age != 24;
+____________________________________________________
+SELECT * FROM persons4
+WHERE Age >= 18 AND Age <=50;
+________________________________________________________
+SELECT * FROM persons4
+WHERE Age >= 18 AND City = "karachi";
+__________________________________________________________
+SELECT * FROM persons4
+WHERE City = "lahore" OR City = "karachi";
+_____________________________________________________________
+SELECT * FROM persons4
+WHERE (City = "lahore" OR City = "karachi") AND LastName = "ali";
+____________________________________________________________________
+SELECT * FROM persons4
+WHERE NOT (City = "lahore" OR City = "karachi");

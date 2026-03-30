@@ -1,0 +1,31 @@
+CREATE DATABASE databasename;
+
+DROP DATABASE databasename;
+
+CREATE TABLE Persons (
+    PersonID int,
+    LastName varchar(255),
+    FirstName varchar(255),
+    Address varchar(255),
+    City varchar(255)
+);
+
+DROP TABLE Persons;
+
+TRUNCATE TABLE Persons;
+
+ALTER TABLE Persons
+ADD Email varchar(255);
+
+ALTER TABLE Persons
+DROP COLUMN Email;
+
+ALTER TABLE Persons
+MODIFY COLUMN Address int;
+
+INSERT INTO Persons
+VALUES (1, 'Hasan','muhammad','xyz','karachi');
+
+
+
+
